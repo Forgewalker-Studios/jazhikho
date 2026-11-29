@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:00:15.400907+00:00",
+  "generated_at": "2026-11-29T07:25:29.935217+00:00",
   "source_profile_url": "https://jazhikho.itch.io/",
   "projects": [
     {
@@ -335,6 +335,33 @@
         "Code",
         "Sounds",
         "Text"
+      ],
+      "updated_at": "",
+      "updated_text": ""
+    },
+    {
+      "title": "Relationship Overhead Tool",
+      "slug": "relationship-overhead-tool",
+      "url": "https://jazhikho.itch.io/relationship-overhead-tool",
+      "description": "A relationship simulation sandbox for measuring complexity overhead.",
+      "cover_image": "https://img.itch.zone/aW1nLzI2MzA2ODM3LnBuZw==/315x250%23c/w8pSEf.png",
+      "status": "Released",
+      "category": "Tool",
+      "genre": "Simulation",
+      "made_with": [],
+      "tags": [
+        "Drama",
+        "game-development",
+        "Narrative",
+        "relationship",
+        "Sandbox",
+        "storytelling",
+        "systems",
+        "tool"
+      ],
+      "ai_disclosure": [
+        "AI Assisted",
+        "Code"
       ],
       "updated_at": "",
       "updated_text": ""
