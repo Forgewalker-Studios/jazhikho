@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:25:02.844418+00:00",
+  "generated_at": "2026-12-04T07:54:59.720362+00:00",
   "source_profile_url": "https://jazhikho.itch.io/",
   "projects": [
     {
@@ -244,6 +244,39 @@
       "ai_disclosure": [
         "AI Assisted",
         "Code"
+      ],
+      "updated_at": "",
+      "updated_text": ""
+    },
+    {
+      "title": "Project Harvest",
+      "slug": "project-harvest",
+      "url": "https://jazhikho.itch.io/project-harvest",
+      "description": "A first-person psychological horror experience set in a shifting corn maze. Identity is fragmented; the maze remembers.",
+      "cover_image": "https://img.itch.zone/aW1nLzIzNzMxNjYxLnBuZw==/315x250%23c/%2FkC2yu.png",
+      "status": "Released",
+      "category": "",
+      "genre": "Puzzle",
+      "made_with": [
+        "Blender",
+        "Godot",
+        "3ds Max"
+      ],
+      "tags": [
+        "3D",
+        "Atmospheric",
+        "Godot",
+        "Halloween",
+        "Horror",
+        "Psychological Horror",
+        "Roguelite",
+        "Story Rich",
+        "Walking simulator"
+      ],
+      "ai_disclosure": [
+        "AI Assisted",
+        "Code",
+        "Text"
       ],
       "updated_at": "",
       "updated_text": ""
