@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-09T11:19:20.893294+00:00",
+  "generated_at": "2026-12-10T02:59:17.239658+00:00",
   "source_profile_url": "https://jazhikho.itch.io/",
   "projects": [
+    {
+      "title": "Asteroid Breaker Prototype",
+      "slug": "asteroid-breaker-prototype",
+      "url": "https://jazhikho.itch.io/asteroid-breaker-prototype",
+      "description": "A prototype of an asteroid breaker game",
+      "cover_image": "https://img.itch.zone/aW1nLzI4MzQ3OTk4LnBuZw==/315x250%23c/ASQD6m.png",
+      "status": "Prototype",
+      "category": "",
+      "genre": "Simulation",
+      "made_with": [],
+      "tags": [
+        "Asteroids",
+        "Prototype",
+        "Space"
+      ],
+      "ai_disclosure": [
+        "AI Assisted",
+        "Code",
+        "Text"
+      ],
+      "updated_at": "",
+      "updated_text": ""
+    },
     {
       "title": "What We Left There",
       "slug": "what-we-left-there",
@@ -19,6 +42,70 @@
         "AI Assisted",
         "Code",
         "Graphics",
+        "Text"
+      ],
+      "updated_at": "",
+      "updated_text": ""
+    },
+    {
+      "title": "Signal Rift",
+      "slug": "signal-rift",
+      "url": "https://jazhikho.itch.io/signal-rift",
+      "description": "Patrol the Cyrannus system, upgrade your ship, and hunt pirate signals amongst false echoes.",
+      "cover_image": "https://img.itch.zone/aW1nLzI4MTU1NDc3LnBuZw==/315x250%23c/Fj89w1.png",
+      "status": "Released",
+      "category": "",
+      "genre": "Shooter",
+      "made_with": [
+        "Godot"
+      ],
+      "tags": [
+        "2D",
+        "Arcade",
+        "Exploration",
+        "Sci-fi",
+        "Singleplayer",
+        "Space",
+        "Space Sim",
+        "storygame",
+        "Top down shooter",
+        "upgrades"
+      ],
+      "ai_disclosure": [
+        "AI Assisted",
+        "Code",
+        "Graphics",
+        "Sounds",
+        "Text"
+      ],
+      "updated_at": "",
+      "updated_text": ""
+    },
+    {
+      "title": "Project Clanker",
+      "slug": "project-clanker",
+      "url": "https://jazhikho.itch.io/project-clanker",
+      "description": "Wake up as a small maintenance robot in a dead factory. A lonely sentient door asks you to restore its memory.",
+      "cover_image": "https://img.itch.zone/aW1nLzI4MDIzNDMxLnBuZw==/315x250%23c/6rE8Mr.png",
+      "status": "Prototype",
+      "category": "",
+      "genre": "Platformer",
+      "made_with": [
+        "Godot"
+      ],
+      "tags": [
+        "2D",
+        "Horror",
+        "Indie",
+        "Metroidvania",
+        "Multiple Endings",
+        "Narrative"
+      ],
+      "ai_disclosure": [
+        "AI Assisted",
+        "Code",
+        "Graphics",
+        "Sounds",
         "Text"
       ],
       "updated_at": "",
@@ -159,7 +246,7 @@
         "Code"
       ],
       "updated_at": "2026-12-08T20:13:00+00:00",
-      "updated_text": "08 December 2026 @ 20:13 UTC 15 hours ago"
+      "updated_text": "08 December 2026 @ 20:13 UTC 1 day ago"
     },
     {
       "title": "Project Harvest",
@@ -271,6 +358,36 @@
         "storytelling",
         "systems",
         "tool"
+      ],
+      "ai_disclosure": [
+        "AI Assisted",
+        "Code"
+      ],
+      "updated_at": "",
+      "updated_text": ""
+    },
+    {
+      "title": "Private Eye Pierce & The Ink Spill",
+      "slug": "private-eye-pierce-the-ink-spill",
+      "url": "https://jazhikho.itch.io/private-eye-pierce-the-ink-spill",
+      "description": "A washed-up detective escapes the monotony of his grayscale office as color invades the outside world",
+      "cover_image": "https://img.itch.zone/aW1nLzI1NDAyNzg1LnBuZw==/315x250%23c/3arWw%2F.png",
+      "status": "Prototype",
+      "category": "",
+      "genre": "Puzzle",
+      "made_with": [
+        "Unity",
+        "Aseprite"
+      ],
+      "tags": [
+        "2D",
+        "Atmospheric",
+        "Black and White",
+        "Casual",
+        "Comedy",
+        "Mouse only",
+        "Noir",
+        "Point & Click"
       ],
       "ai_disclosure": [
         "AI Assisted",
