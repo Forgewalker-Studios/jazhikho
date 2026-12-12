@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-10T22:40:00.506394+00:00",
+  "generated_at": "2026-12-12T09:32:15.116616+00:00",
   "source_profile_url": "https://jazhikho.itch.io/",
   "projects": [
-    {
-      "title": "Asteroid Breaker Prototype",
-      "slug": "asteroid-breaker-prototype",
-      "url": "https://jazhikho.itch.io/asteroid-breaker-prototype",
-      "description": "A prototype of an asteroid breaker game",
-      "cover_image": "https://img.itch.zone/aW1nLzI4MzQ3OTk4LnBuZw==/315x250%23c/ASQD6m.png",
-      "status": "Prototype",
-      "category": "",
-      "genre": "Simulation",
-      "made_with": [],
-      "tags": [
-        "Asteroids",
-        "Prototype",
-        "Space"
-      ],
-      "ai_disclosure": [
-        "AI Assisted",
-        "Code",
-        "Text"
-      ],
-      "updated_at": "",
-      "updated_text": ""
-    },
     {
       "title": "What We Left There",
       "slug": "what-we-left-there",
@@ -70,36 +47,6 @@
         "storygame",
         "Top down shooter",
         "upgrades"
-      ],
-      "ai_disclosure": [
-        "AI Assisted",
-        "Code",
-        "Graphics",
-        "Sounds",
-        "Text"
-      ],
-      "updated_at": "",
-      "updated_text": ""
-    },
-    {
-      "title": "Project Clanker",
-      "slug": "project-clanker",
-      "url": "https://jazhikho.itch.io/project-clanker",
-      "description": "Wake up as a small maintenance robot in a dead factory. A lonely sentient door asks you to restore its memory.",
-      "cover_image": "https://img.itch.zone/aW1nLzI4MDIzNDMxLnBuZw==/315x250%23c/6rE8Mr.png",
-      "status": "Prototype",
-      "category": "",
-      "genre": "Platformer",
-      "made_with": [
-        "Godot"
-      ],
-      "tags": [
-        "2D",
-        "Horror",
-        "Indie",
-        "Metroidvania",
-        "Multiple Endings",
-        "Narrative"
       ],
       "ai_disclosure": [
         "AI Assisted",
@@ -194,31 +141,6 @@
       "updated_text": ""
     },
     {
-      "title": "Around the Bend",
-      "slug": "around-the-bend",
-      "url": "https://jazhikho.itch.io/around-the-bend",
-      "description": "Paddle down the River Feral. Who do you trust? Are you ready to make it on your own?",
-      "cover_image": "https://img.itch.zone/aW1nLzI3MzIwNjYzLnBuZw==/315x250%23c/OSX%2F%2BU.png",
-      "status": "Released",
-      "category": "",
-      "genre": "Adventure",
-      "made_with": [
-        "bitsy"
-      ],
-      "tags": [
-        "Bitsy",
-        "Comedy",
-        "Multiple Endings",
-        "Narrative",
-        "No AI",
-        "Pixel Art",
-        "Singleplayer"
-      ],
-      "ai_disclosure": [],
-      "updated_at": "",
-      "updated_text": ""
-    },
-    {
       "title": "StarGen",
       "slug": "stargen",
       "url": "https://jazhikho.itch.io/stargen",
@@ -246,7 +168,7 @@
         "Code"
       ],
       "updated_at": "2026-12-08T20:13:00+00:00",
-      "updated_text": "08 December 2026 @ 20:13 UTC 2 days ago"
+      "updated_text": "08 December 2026 @ 20:13 UTC 3 days ago"
     },
     {
       "title": "Project Harvest",
@@ -272,33 +194,6 @@
         "Roguelite",
         "Story Rich",
         "Walking simulator"
-      ],
-      "ai_disclosure": [
-        "AI Assisted",
-        "Code",
-        "Text"
-      ],
-      "updated_at": "",
-      "updated_text": ""
-    },
-    {
-      "title": "Loot, Luck & Liability",
-      "slug": "loot-luck-liability",
-      "url": "https://jazhikho.itch.io/loot-luck-liability",
-      "description": "Now hiring: Dungeon retrieval. Competitive pay. Previous near-death experience a plus. No Luck required.",
-      "cover_image": "https://img.itch.zone/aW1nLzI2MDQ3ODk2LnBuZw==/315x250%23c/YZEQdq.png",
-      "status": "Released",
-      "category": "",
-      "genre": "Role Playing",
-      "made_with": [],
-      "tags": [
-        "AI Assisted",
-        "Casual",
-        "Comedy",
-        "Dungeon Crawler",
-        "Funny",
-        "Relaxing",
-        "Roguelite"
       ],
       "ai_disclosure": [
         "AI Assisted",
@@ -451,32 +346,6 @@
         "Sounds",
         "Text"
       ],
-      "updated_at": "",
-      "updated_text": ""
-    },
-    {
-      "title": "Sample Pack - Low Poly Library Assets",
-      "slug": "low-poly-library-assets",
-      "url": "https://jazhikho.itch.io/low-poly-library-assets",
-      "description": "\u200bA sample pack of four low-poly library assets",
-      "cover_image": "https://img.itch.zone/aW1nLzI2NjkxNjY4LnBuZw==/315x250%23c/w1jzIX.png",
-      "status": "Released",
-      "category": "Assets",
-      "genre": "",
-      "made_with": [
-        "Blender",
-        "Godot"
-      ],
-      "tags": [
-        "3D",
-        "Asset Pack",
-        "Furniture",
-        "Godot",
-        "library",
-        "Low-poly",
-        "No AI"
-      ],
-      "ai_disclosure": [],
       "updated_at": "",
       "updated_text": ""
     },
