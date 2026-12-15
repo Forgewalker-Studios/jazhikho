@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:32:23.037650+00:00",
+  "generated_at": "2026-12-15T13:55:01.992282+00:00",
   "source_profile_url": "https://jazhikho.itch.io/",
   "discovered_projects": [
     {
@@ -158,13 +158,13 @@
       "summary": "It\u2019s been a long seven months since I last posted any updates to StarGen. However, it was not dead during that time. Currently, StarGen is in release build 0.13, the Alpha..."
     },
     {
-      "project_title": "Project Clanker",
-      "project_slug": "project-clanker",
-      "project_url": "https://jazhikho.itch.io/project-clanker",
-      "title": "Postmortem: Am I Doing This Right?",
-      "link": "https://jazhikho.itch.io/project-clanker/devlog/1562535/postmortem-am-i-doing-this-right",
-      "published_at": "2026-06-24T16:31:13+00:00",
-      "summary": "The Door Remembers, or Project Clanker as it was called during development, is my submission for Week 6 of One Game A Week, hosted by ForgeWalker Studios; first, I would like to..."
+      "project_title": "Signal Rift",
+      "project_slug": "signal-rift",
+      "project_url": "https://jazhikho.itch.io/signal-rift",
+      "title": "Signal Rift Post Mortem",
+      "link": "https://jazhikho.itch.io/signal-rift/devlog/1567191/signal-rift-post-mortem",
+      "published_at": "2026-06-28T16:06:02+00:00",
+      "summary": "**Signal Rift \u2014 Postmortem ** *A 2D arcade space shooter built in Godot in about a week. Honest notes on jam DNA, scope, AI, assets, and why planning beat vibes. * **Where it..."
     },
     {
       "project_title": "Spellweaver",
