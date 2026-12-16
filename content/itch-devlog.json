@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:55:01.992282+00:00",
+  "generated_at": "2026-12-16T08:32:28.606120+00:00",
   "source_profile_url": "https://jazhikho.itch.io/",
   "discovered_projects": [
     {
@@ -167,6 +167,15 @@
       "summary": "**Signal Rift \u2014 Postmortem ** *A 2D arcade space shooter built in Godot in about a week. Honest notes on jam DNA, scope, AI, assets, and why planning beat vibes. * **Where it..."
     },
     {
+      "project_title": "Project Clanker",
+      "project_slug": "project-clanker",
+      "project_url": "https://jazhikho.itch.io/project-clanker",
+      "title": "Postmortem: Am I Doing This Right?",
+      "link": "https://jazhikho.itch.io/project-clanker/devlog/1562535/postmortem-am-i-doing-this-right",
+      "published_at": "2026-06-24T16:31:13+00:00",
+      "summary": "The Door Remembers, or Project Clanker as it was called during development, is my submission for Week 6 of One Game A Week, hosted by ForgeWalker Studios; first, I would like to..."
+    },
+    {
       "project_title": "Spellweaver",
       "project_slug": "spellweaver",
       "project_url": "https://jazhikho.itch.io/spellweaver",
@@ -246,15 +255,6 @@
       "link": "https://jazhikho.itch.io/stargen/devlog/1470375/aaaaaand-its-here",
       "published_at": "2026-03-27T01:45:29+00:00",
       "summary": "It is here, the showcase version of StarGen. As for my release schedule: there will be no further release builds while development is frozen until late April or early May\u2014bug..."
-    },
-    {
-      "project_title": "StarGen",
-      "project_slug": "stargen",
-      "project_url": "https://jazhikho.itch.io/stargen",
-      "title": "Attention: Incoming Update!",
-      "link": "https://jazhikho.itch.io/stargen/devlog/1467530/attention-incoming-update",
-      "published_at": "2026-03-23T21:10:20+00:00",
-      "summary": "StarGen v0.8 is coming soon! With this release, additional updates are getting ready to freeze for roughly the next month. While I will still be working on StarGen in the..."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:55:01.992733+00:00",
+  "generated_at": "2026-12-16T08:32:28.606703+00:00",
   "source_profile_url": "https://jazhikho.itch.io/",
   "projects": [
     {
@@ -20,6 +20,28 @@
       "ai_disclosure": [
         "AI Assisted",
         "Code",
+        "Text"
+      ],
+      "updated_at": "",
+      "updated_text": ""
+    },
+    {
+      "title": "What We Left There",
+      "slug": "what-we-left-there",
+      "url": "https://jazhikho.itch.io/what-we-left-there",
+      "description": "After a transport crash on a frontier world, Jack and Iria are forced to rebuild something that broke under pressure.",
+      "cover_image": "https://img.itch.zone/aW1nLzI3NzMxMDAzLnBuZw==/315x250%23c/m%2FP7vW.png",
+      "status": "Released",
+      "category": "",
+      "genre": "Visual Novel",
+      "made_with": [
+        "Ren'Py"
+      ],
+      "tags": [],
+      "ai_disclosure": [
+        "AI Assisted",
+        "Code",
+        "Graphics",
         "Text"
       ],
       "updated_at": "",
@@ -140,6 +162,38 @@
       "updated_text": ""
     },
     {
+      "title": "Untitled Map Game",
+      "slug": "untitled-map-game",
+      "url": "https://jazhikho.itch.io/untitled-map-game",
+      "description": "Chart a world tile by tile before HQ runs out of supplies and morale. Dispatch teams, manage a frontier, and survive.",
+      "cover_image": "https://img.itch.zone/aW1nLzI3NDMzODA5LnBuZw==/315x250%23c/xJz3sw.png",
+      "status": "Released",
+      "category": "",
+      "genre": "Simulation , Strategy",
+      "made_with": [
+        "Godot"
+      ],
+      "tags": [
+        "Casual",
+        "Exploration",
+        "Godot",
+        "Management",
+        "Procedural Generation",
+        "Tilemap",
+        "Top-Down",
+        "Turn-based Strategy"
+      ],
+      "ai_disclosure": [
+        "AI Assisted",
+        "Code",
+        "Graphics",
+        "Sounds",
+        "Text"
+      ],
+      "updated_at": "",
+      "updated_text": ""
+    },
+    {
       "title": "Around the Bend",
       "slug": "around-the-bend",
       "url": "https://jazhikho.itch.io/around-the-bend",
@@ -192,7 +246,7 @@
         "Code"
       ],
       "updated_at": "2026-12-08T20:13:00+00:00",
-      "updated_text": "08 December 2026 @ 20:13 UTC 6 days ago"
+      "updated_text": "08 December 2026 @ 20:13 UTC 7 days ago"
     },
     {
       "title": "Project Harvest",
