@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:32:28.606703+00:00",
+  "generated_at": "2026-12-17T05:50:38.874142+00:00",
   "source_profile_url": "https://jazhikho.itch.io/",
   "projects": [
     {
@@ -246,7 +246,7 @@
         "Code"
       ],
       "updated_at": "2026-12-08T20:13:00+00:00",
-      "updated_text": "08 December 2026 @ 20:13 UTC 7 days ago"
+      "updated_text": "08 December 2026 @ 20:13 UTC 8 days ago"
     },
     {
       "title": "Project Harvest",
@@ -340,33 +340,6 @@
       "updated_text": ""
     },
     {
-      "title": "Relationship Overhead Tool",
-      "slug": "relationship-overhead-tool",
-      "url": "https://jazhikho.itch.io/relationship-overhead-tool",
-      "description": "A relationship simulation sandbox for measuring complexity overhead.",
-      "cover_image": "https://img.itch.zone/aW1nLzI2MzA2ODM3LnBuZw==/315x250%23c/w8pSEf.png",
-      "status": "Released",
-      "category": "Tool",
-      "genre": "Simulation",
-      "made_with": [],
-      "tags": [
-        "Drama",
-        "game-development",
-        "Narrative",
-        "relationship",
-        "Sandbox",
-        "storytelling",
-        "systems",
-        "tool"
-      ],
-      "ai_disclosure": [
-        "AI Assisted",
-        "Code"
-      ],
-      "updated_at": "",
-      "updated_text": ""
-    },
-    {
       "title": "Private Eye Pierce & The Ink Spill",
       "slug": "private-eye-pierce-the-ink-spill",
       "url": "https://jazhikho.itch.io/private-eye-pierce-the-ink-spill",
@@ -451,57 +424,6 @@
         "Sounds",
         "Text"
       ],
-      "updated_at": "",
-      "updated_text": ""
-    },
-    {
-      "title": "Sample Pack - Low Poly Library Assets",
-      "slug": "low-poly-library-assets",
-      "url": "https://jazhikho.itch.io/low-poly-library-assets",
-      "description": "\u200bA sample pack of four low-poly library assets",
-      "cover_image": "https://img.itch.zone/aW1nLzI2NjkxNjY4LnBuZw==/315x250%23c/w1jzIX.png",
-      "status": "Released",
-      "category": "Assets",
-      "genre": "",
-      "made_with": [
-        "Blender",
-        "Godot"
-      ],
-      "tags": [
-        "3D",
-        "Asset Pack",
-        "Furniture",
-        "Godot",
-        "library",
-        "Low-poly",
-        "No AI"
-      ],
-      "ai_disclosure": [],
-      "updated_at": "",
-      "updated_text": ""
-    },
-    {
-      "title": "WinterIsComing",
-      "slug": "winteriscoming",
-      "url": "https://jazhikho.itch.io/winteriscoming",
-      "description": "A frozen dragon statue abandoned in a snowy drift",
-      "cover_image": "https://img.itch.zone/aW1nLzI0NzkzMjI1LnBuZw==/315x250%23c/V99CY2.png",
-      "status": "Released",
-      "category": "Assets",
-      "genre": "",
-      "made_with": [
-        "Blender"
-      ],
-      "tags": [
-        "3D",
-        "Blender",
-        "Dragons",
-        "Fantasy",
-        "Modeling",
-        "Models",
-        "No AI"
-      ],
-      "ai_disclosure": [],
       "updated_at": "",
       "updated_text": ""
     }
