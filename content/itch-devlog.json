@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:36:05.555801+00:00",
+  "generated_at": "2026-12-21T05:38:18.096813+00:00",
   "source_profile_url": "https://jazhikho.itch.io/",
   "discovered_projects": [
     {
@@ -176,15 +176,6 @@
       "summary": "The Door Remembers, or Project Clanker as it was called during development, is my submission for Week 6 of One Game A Week, hosted by ForgeWalker Studios; first, I would like to..."
     },
     {
-      "project_title": "Spellweaver",
-      "project_slug": "spellweaver",
-      "project_url": "https://jazhikho.itch.io/spellweaver",
-      "title": "So... what's up with this game?",
-      "link": "https://jazhikho.itch.io/spellweaver/devlog/1553960/so-whats-up-with-this-game",
-      "published_at": "2026-06-14T20:42:53+00:00",
-      "summary": "Spellweaver was a small game I made using Defold. The intent here was to learn the Defold engine a bit and how to use it, as I have other work I am doing with the engine. The..."
-    },
-    {
       "project_title": "StarGen",
       "project_slug": "stargen",
       "project_url": "https://jazhikho.itch.io/stargen",
@@ -255,6 +246,15 @@
       "link": "https://jazhikho.itch.io/stargen/devlog/1456772/v05-release",
       "published_at": "2026-03-13T15:36:28+00:00",
       "summary": "I\u2019m not sure what happened to the v0.4 version, but it was never released anywhere. I decided not to make a big deal about it and just go ahead and release 0.5 instead. This..."
+    },
+    {
+      "project_title": "Project Harvest",
+      "project_slug": "project-harvest",
+      "project_url": "https://jazhikho.itch.io/project-harvest",
+      "title": "1.6 Release! (And why it's not 2.0)",
+      "link": "https://jazhikho.itch.io/project-harvest/devlog/1452274/16-release-and-why-its-not-20",
+      "published_at": "2026-03-08T15:00:54+00:00",
+      "summary": "So, I pushed what I think will be the Final release (for now) of this game. And it\u2019s a 1.6 release, not a 2.0 release. I didn\u2019t end up changing the game play despite wanting to..."
     }
   ]
 }
